@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ilma Azeem — Data Portfolio (Power BI • SQL • Python)</title>
+  <meta name="description" content="Portfolio showcasing Power BI dashboards, SQL projects, and Python analytics apps." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    // basic dark mode support
+    const userPref = localStorage.getItem('theme');
+    if (userPref === 'dark' || (!userPref && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+      document.documentElement.classList.add('dark');
+    }
+  </script>
+  <style>
+    :root { --card: 0 0% 100%; --card-foreground: 222.2 84% 4.9%; }
+    .glass { backdrop-filter: blur(8px); background: rgba(255,255,255,0.6); }
+    .dark .glass { background: rgba(17,24,39,0.6); }
+  </style>
+</head>
+<body class="bg-gradient-to-b from-slate-50 to-white dark:from-slate-950 dark:to-slate-900 text-slate-800 dark:text-slate-100 font-[Inter]">
+  <!-- Nav -->
+  <header class="sticky top-0 z-50 backdrop-blur border-b border-slate-200/60 dark:border-slate-800/60 bg-white/60 dark:bg-slate-900/60">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+      <a href="#" class="font-extrabold tracking-tight text-xl">Ilma Azeem<span class="text-indigo-600">.portfolio</span></a>
+      <nav class="hidden sm:flex gap-6 text-sm font-medium">
+        <a href="#powerbi" class="hover:text-indigo-600">Power BI</a>
+        <a href="#sql" class="hover:text-indigo-600">SQL</a>
+        <a href="#python" class="hover:text-indigo-600">Python</a>
+        <a href="#about" class="hover:text-indigo-600">About</a>
+        <a href="#contact" class="hover:text-indigo-600">Contact</a>
+      </nav>
+      <button id="themeToggle" class="rounded-xl border px-3 py-1.5 text-sm hover:bg-slate-50 dark:hover:bg-slate-800">🌙/☀️</button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="max-w-6xl mx-auto px-4 py-16">
+    <div class="grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <h1 class="text-3xl md:text-5xl font-extrabold leading-tight">Data stories with <span class="text-indigo-600">Power BI</span>, performance with <span class="text-indigo-600">SQL</span>, and automation in <span class="text-indigo-600">Python</span>.</h1>
+        <p class="mt-4 text-slate-600 dark:text-slate-300">I turn messy data into clear, actionable insights. Explore interactive dashboards, query design, and end‑to‑end analytics apps.</p>
+        <div class="mt-6 flex flex-wrap gap-3">
+          <a href="#powerbi" class="px-4 py-2 rounded-xl bg-indigo-600 text-white hover:bg-indigo-700">View Power BI</a>
+          <a href="#sql" class="px-4 py-2 rounded-xl border hover:bg-slate-50 dark:hover:bg-slate-800">View SQL</a>
+          <a href="#python" class="px-4 py-2 rounded-xl border hover:bg-slate-50 dark:hover:bg-slate-800">View Python</a>
+        </div>
+      </div>
+      <div class="relative">
+        <div class="glass rounded-3xl p-6 border border-slate-200/60 dark:border-slate-800/60 shadow-xl">
+          <div class="grid grid-cols-2 gap-4">
+            <div class="p-4 rounded-2xl bg-white/70 dark:bg-slate-900/70 border border-slate-200/60 dark:border-slate-800/60">
+              <h3 class="font-bold">KPIs</h3>
+              <p class="text-sm text-slate-500 dark:text-slate-400">Revenue, CAC, LTV</p>
+            </div>
+            <div class="p-4 rounded-2xl bg-white/70 dark:bg-slate-900/70 border border-slate-200/60 dark:border-slate-800/60">
+              <h3 class="font-bold">SQL</h3>
+              <p class="text-sm text-slate-500 dark:text-slate-400">CTEs, Window Fx</p>
+            </div>
+            <div class="p-4 rounded-2xl bg-white/70 dark:bg-slate-900/70 border border-slate-200/60 dark:border-slate-800/60">
+              <h3 class="font-bold">Python</h3>
+              <p class="text-sm text-slate-500 dark:text-slate-400">Pandas, Plotly</p>
+            </div>
+            <div class="p-4 rounded-2xl bg-white/70 dark:bg-slate-900/70 border border-slate-200/60 dark:border-slate-800/60">
+              <h3 class="font-bold">Automation</h3>
+              <p class="text-sm text-slate-500 dark:text-slate-400">Pipelines & Apps</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Power BI Section -->
+  <section id="powerbi" class="max-w-6xl mx-auto px-4 py-12">
+    <div class="flex items-end justify-between gap-4 mb-6">
+      <div>
+        <h2 class="text-2xl md:text-3xl font-extrabold">Power BI Dashboards</h2>
+        <p class="text-slate-600 dark:text-slate-300">Interactive reports published via <span class="font-semibold">Publish to web</span> (public) or embedded securely.</p>
+      </div>
+      <a class="text-sm underline hover:no-underline" href="#">All dashboards →</a>
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- CARD TEMPLATE: duplicate and replace links / images -->
+      <article class="rounded-2xl overflow-hidden border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow">
+        <div class="aspect-video bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-slate-400">
+          <!-- Replace with a thumbnail image of your report -->
+          <span class="text-sm">Thumbnail</span>
+        </div>
+        <div class="p-4">
+          <h3 class="font-bold">Sales Performance Dashboard</h3>
+          <p class="text-sm text-slate-500 dark:text-slate-400">Region trends, top products, and predictive forecast.</p>
+          <div class="mt-4 flex gap-3">
+            <!-- If using "Publish to web" (public), paste the iframe link below -->
+            <a href="#sales-report" class="px-3 py-1.5 text-sm rounded-lg bg-indigo-600 text-white hover:bg-indigo-700">View report</a>
+            <a href="#" class="px-3 py-1.5 text-sm rounded-lg border hover:bg-slate-50 dark:hover:bg-slate-800">Case study</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="rounded-2xl overflow-hidden border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow">
+        <div class="aspect-video bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-slate-400">
+          <span class="text-sm">Thumbnail</span>
+        </div>
+        <div class="p-4">
+          <h3 class="font-bold">Customer Churn Insights</h3>
+          <p class="text-sm text-slate-500 dark:text-slate-400">Cohorts, retention, and churn drivers.</p>
+          <div class="mt-4 flex gap-3">
+            <a href="#churn-report" class="px-3 py-1.5 text-sm rounded-lg bg-indigo-600 text-white hover:bg-indigo-700">View report</a>
+            <a href="#" class="px-3 py-1.5 text-sm rounded-lg border hover:bg-slate-50 dark:hover:bg-slate-800">Case study</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="rounded-2xl overflow-hidden border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow">
+        <div class="aspect-video bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-slate-400">
+          <span class="text-sm">Thumbnail</span>
+        </div>
+        <div class="p-4">
+          <h3 class="font-bold">Finance KPI Tracker</h3>
+          <p class="text-sm text-slate-500 dark:text-slate-400">P&L, cash flow, and variance analysis.</p>
+          <div class="mt-4 flex gap-3">
+            <a href="#finance-report" class="px-3 py-1.5 text-sm rounded-lg bg-indigo-600 text-white hover:bg-indigo-700">View report</a>
+            <a href="#" class="px-3 py-1.5 text-sm rounded-lg border hover:bg-slate-50 dark:hover:bg-slate-800">Case study</a>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- Optional: on-page embed targets -->
+    <div id="sales-report" class="mt-10 rounded-2xl overflow-hidden border border-slate-200 dark:border-slate-800">
+      <!-- Replace the src with your Power BI iframe from "File → Publish to web" (public)**
+           ⚠️ For sensitive data, do NOT use Publish to web. Use secure embed in an app/Workspace. -->
+      <iframe title="Sales Performance" width="100%" height="500" src="" frameborder="0" allowFullScreen="true"></iframe>
+    </div>
+  </section>
+
+  <!-- SQL Section -->
+  <section id="sql" class="max-w-6xl mx-auto px-4 py-12">
+    <div class="flex items-end justify-between gap-4 mb-6">
+      <div>
+        <h2 class="text-2xl md:text-3xl font-extrabold">SQL Projects</h2>
+        <p class="text-slate-600 dark:text-slate-300">Query design, performance tuning, and data quality pipelines.</p>
+      </div>
+      <a class="text-sm underline hover:no-underline" href="#">All repos →</a>
+    </div>
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <article class="rounded-2xl overflow-hidden border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow p-5">
+        <h3 class="font-bold">Data Cleaning Toolkit</h3>
+        <p class="text-sm text-slate-500 dark:text-slate-400">Deduplicate, standardize countries, fix negative amounts, and enforce RI.</p>
+        <div class="mt-4 flex gap-3">
+          <a class="px-3 py-1.5 text-sm rounded-lg bg-indigo-600 text-white hover:bg-indigo-700" href="#">View SQL</a>
+          <a class="px-3 py-1.5 text-sm rounded-lg border hover:bg-slate-50 dark:hover:bg-slate-800" href="#">Readme</a>
+        </div>
+      </article>
+      <article class="rounded-2xl overflow-hidden border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow p-5">
+        <h3 class="font-bold">Sales Analytics Warehouse</h3>
+        <p class="text-sm text-slate-500 dark:text-slate-400">Star schema, SCD, and window functions for KPIs.</p>
+        <div class="mt-4 flex gap-3">
+          <a class="px-3 py-1.5 text-sm rounded-lg bg-indigo-600 text-white hover:bg-indigo-700" href="#">View SQL</a>
+          <a class="px-3 py-1.5 text-sm rounded-lg border hover:bg-slate-50 dark:hover:bg-slate-800" href="#">Readme</a>
+        </div>
+      </article>
+      <article class="rounded-2xl overflow-hidden border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow p-5">
+        <h3 class="font-bold">Performance Tuning Lab</h3>
+        <p class="text-sm text-slate-500 dark:text-slate-400">Indexing strategy, parameter sniffing, and plan cache demos.</p>
+        <div class="mt-4 flex gap-3">
+          <a class="px-3 py-1.5 text-sm rounded-lg bg-indigo-600 text-white hover:bg-indigo-700" href="#">View SQL</a>
+          <a class="px-3 py-1.5 text-sm rounded-lg border hover:bg-slate-50 dark:hover:bg-slate-800" href="#">Readme</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Python Section -->
+  <section id="python" class="max-w-6xl mx-auto px-4 py-12">
+    <div class="flex items-end justify-between gap-4 mb-6">
+      <div>
+        <h2 class="text-2xl md:text-3xl font-extrabold">Python Apps & Notebooks</h2>
+        <p class="text-slate-600 dark:text-slate-300">Exploratory notebooks and deployable apps for data workflows.</p>
+      </div>
+      <a class="text-sm underline hover:no-underline" href="#">All notebooks →</a>
+    </div>
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <article class="rounded-2xl overflow-hidden border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow p-5">
+        <h3 class="font-bold">Exploratory Analysis: Retail</h3>
+        <p class="text-sm text-slate-500 dark:text-slate-400">EDA with pandas, feature engineering, and basic forecasting.</p>
+        <div class="mt-4 flex gap-3">
+          <a class="px-3 py-1.5 text-sm rounded-lg bg-indigo-600 text-white hover:bg-indigo-700" href="#">Open Notebook</a>
+          <a class="px-3 py-1.5 text-sm rounded-lg border hover:bg-slate-50 dark:hover:bg-slate-800" href="#">nbviewer</a>
+        </div>
+      </article>
+      <article class="rounded-2xl overflow-hidden border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow p-5">
+        <h3 class="font-bold">Churn Prediction App</h3>
+        <p class="text-sm text-slate-500 dark:text-slate-400">Streamlit app for quick what‑if analysis.</p>
+        <div class="mt-4 flex gap-3">
+          <a class="px-3 py-1.5 text-sm rounded-lg bg-indigo-600 text-white hover:bg-indigo-700" href="#">Live App</a>
+          <a class="px-3 py-1.5 text-sm rounded-lg border hover:bg-slate-50 dark:hover:bg-slate-800" href="#">Code</a>
+        </div>
+      </article>
+      <article class="rounded-2xl overflow-hidden border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow p-5">
+        <h3 class="font-bold">Automated Reporting</h3>
+        <p class="text-sm text-slate-500 dark:text-slate-400">Scheduled pipeline: extract → transform → email PDF.</p>
+        <div class="mt-4 flex gap-3">
+          <a class="px-3 py-1.5 text-sm rounded-lg bg-indigo-600 text-white hover:bg-indigo-700" href="#">Repo</a>
+          <a class="px-3 py-1.5 text-sm rounded-lg border hover:bg-slate-50 dark:hover:bg-slate-800" href="#">Docs</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="max-w-3xl mx-auto px-4 py-12">
+    <h2 class="text-2xl md:text-3xl font-extrabold mb-3">About</h2>
+    <p class="text-slate-700 dark:text-slate-300">I'm a data professional specializing in BI solutions, data modeling, and analytics engineering. Tools I use: Power BI, SQL Server, PostgreSQL, DAX, Power Query, Python (pandas, scikit‑learn), and GitHub Actions.</p>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="max-w-3xl mx-auto px-4 pb-16">
+    <h2 class="text-2xl md:text-3xl font-extrabold mb-3">Contact</h2>
+    <div class="rounded-2xl border border-slate-200 dark:border-slate-800 p-6 bg-white dark:bg-slate-900">
+      <form action="https://formspree.io/f/your-id" method="POST" class="grid gap-4">
+        <!-- Replace action URL with your Formspree or Netlify form endpoint -->
+        <input required name="name" placeholder="Your name" class="px-4 py-2 rounded-xl border bg-transparent" />
+        <input required type="email" name="email" placeholder="Your email" class="px-4 py-2 rounded-xl border bg-transparent" />
+        <textarea required name="message" placeholder="How can I help?" rows="5" class="px-4 py-2 rounded-xl border bg-transparent"></textarea>
+        <button class="justify-self-start px-4 py-2 rounded-xl bg-indigo-600 text-white hover:bg-indigo-700">Send</button>
+      </form>
+      <p class="text-xs text-slate-500 mt-3">Or email me: <span class="underline">your@email.com</span></p>
+    </div>
+  </section>
+
+  <footer class="border-t border-slate-200 dark:border-slate-800 py-8 text-center text-sm text-slate-500">
+    © <span id="year"></span> Ilma Azeem. Built with HTML + Tailwind. Dark mode supported.
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('themeToggle').addEventListener('click', () => {
+      const isDark = document.documentElement.classList.toggle('dark');
+      localStorage.setItem('theme', isDark ? 'dark' : 'light');
+    });
+  </script>
+
+  <!-- HOW‑TO: EMBEDS & LINKS
+  Power BI (public): File → Publish to web → copy iframe → paste into src of the iframe above.
+  Power BI (secure): Publish to a Workspace, create an App, and link to that app page (requires auth).
+  SQL: Link to GitHub repositories / gists. Add README with problem, dataset, and results screenshots.
+  Python: Deploy Streamlit app on streamlit.io or Hugging Face Spaces; link as "Live App". Notebooks via nbviewer.
+  Hosting: For free hosting use GitHub Pages or Netlify (drag‑and‑drop the folder). Custom domain via your registrar.
+  -->
+</body>
+</html>
